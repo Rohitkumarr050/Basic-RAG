@@ -1,0 +1,23 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.2",
+    "langchain-groq>=1.2.1",
+    "langchain-litellm>=0.12.0",
+    "litellm>=1.113.5",
+    "pymupdf>=2.2",
+    "pypdf>=7.3.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "tiktoken>=0.14.0",
+]
